@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interfaz de Herramientas</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fff;
+        }
+        .header {
+            background-color: #0033a0;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 20px;
+        }
+        .search-bar {
+            background-color: white;
+            color: black;
+            border-radius: 20px;
+            padding: 5px 15px;
+        }
+        .content {
+            background-color: #e36200;
+            padding: 20px;
+            text-align: center;
+        }
+        .products {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        .product {
+            background-color: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            width: 250px;
+        }
+        .product img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 5px;
+        }
+        .pagination {
+            margin-top: 20px;
+        }
+        .pagination button {
+            padding: 8px 12px;
+            border: none;
+            background-color: black;
+            color: white;
+            cursor: pointer;
+            margin: 2px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="logo">LOGO</div>
+        <input type="text" class="search-bar" placeholder="¿Qué estás buscando hoy?">
+        <div class="icons">Perfil | 🛒</div>
+    </div>
+    <div class="content">
+        <h2>Herramientas</h2>
+        <div class="products">
+            <div class="product">
+                <img src="destornillador.jpg" alt="Destornillador">
+                <h3>Desarmadores Cabinet, mango de PVC</h3>
+                <p>PRETUL</p>
+                <p>6 opciones disponibles</p>
+                <p>Desde: $17.00</p>
+                <button>Ver opciones</button>
+            </div>
+            <div class="product">
+                <img src="raspador.jpg" alt="Mini raspador">
+                <h3>Mini raspador plástico con cuchilla de 1-1/2"</h3>
+                <p>TRUPER</p>
+                <p>$17.00</p>
+                <button>Ver opciones</button>
+            </div>
+            <div class="product">
+                <img src="hilo.jpg" alt="Carrete de hilo">
+                <h3>Carrretes con 100 m de hilo para pesca azules</h3>
+                <p>PRETUL</p>
+                <p>8 opciones disponibles</p>
+                <p>Desde: $8.00</p>

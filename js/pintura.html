@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pintura</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: white;
+        }
+        .header {
+            background-color: #0055A4;
+            color: white;
+            display: flex;
+            align-items: center;
+            padding: 10px;
+        }
+        .logo {
+            width: 80px;
+            margin-right: 20px;
+        }
+        .search-bar {
+            flex-grow: 1;
+        }
+        .search-bar input {
+            width: 100%;
+            padding: 8px;
+        }
+        .profile-cart {
+            display: flex;
+            gap: 20px;
+        }
+        .container {
+            background-color: #E36414;
+            padding: 20px;
+        }
+        .products {
+            display: flex;
+            justify-content: space-around;
+        }
+        .product {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            width: 200px;
+        }
+        .pagination {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .pagination span {
+            background: black;
+            color: white;
+            padding: 5px 10px;
+            margin: 2px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <img src="logo.png" alt="Logo" class="logo">
+        <div class="search-bar">
+            <input type="text" placeholder="¿Qué estás buscando hoy?">
+        </div>
+        <div class="profile-cart">
+            <span>Perfil</span>
+            <span>🛒</span>
+        </div>
+    </div>
+    <div class="container">
+        <h2>Pintura</h2>
+        <div class="products">
+            <div class="product">
+                <img src="brocha.png" alt="Brocha" width="100%">
+                <h3>Brochas uso general, mangos plásticos</h3>
+                <p>PRETUL<br>Desde: $6.50</p>
+                <button>Ver opciones</button>
+            </div>
+            <div class="product">
+                <img src="charola.png" alt="Charola" width="100%">
+                <h3>Charola para rodillo 9"</h3>
+                <p>PRETUL<br>$32.00</p>
+                <button>Ver opciones</button>
+            </div>
+            <div class="product">
+                <img src="pintura.png" alt="Pintura" width="100%">
+                <h3>Pintura en aerosol, negro brillante</h3>
+                <p>TRUPER<br>$42.00</p>
+                <button>Ver opciones</button>
+            </div>
+        </div>
+        <div class="pagination">
+            <span>1</span> <span>2</span> <span>3</span> <span>4</span> <span>5</span>
+        </div>
+    </div>
+</body>
+</html>

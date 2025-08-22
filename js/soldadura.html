@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soldadura</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: white;
+        }
+        .header {
+            background-color: #0055A4;
+            color: white;
+            display: flex;
+            align-items: center;
+            padding: 10px;
+        }
+        .logo {
+            width: 80px;
+            margin-right: 20px;
+        }
+        .search-bar {
+            flex-grow: 1;
+        }
+        .search-bar input {
+            width: 100%;
+            padding: 8px;
+        }
+        .profile-cart {
+            display: flex;
+            gap: 20px;
+        }
+        .container {
+            background-color: #E36414;
+            padding: 20px;
+        }
+        .products {
+            display: flex;
+            justify-content: space-around;
+        }
+        .product {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            width: 200px;
+        }
+        .pagination {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .pagination span {
+            background: black;
+            color: white;
+            padding: 5px 10px;
+            margin: 2px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <img src="logo.png" alt="Logo" class="logo">
+        <div class="search-bar">
+            <input type="text" placeholder="¿Qué estás buscando hoy?">
+        </div>
+        <div class="profile-cart">
+            <span>Perfil</span>
+            <span>🛒</span>
+        </div>
+    </div>
+    <div class="container">
+        <h2>Soldadura</h2>
+        <div class="products">
+            <div class="product">
+                <img src="pasta_soldar.png" alt="Pasta para soldar" width="100%">
+                <h3>Pasta para soldar, 60 g, Truper</h3>
+                <p>TRUPER<br>$23.00</p>
+                <button>Ver opciones</button>
+            </div>
+            <div class="product">
+                <img src="encendedor.png" alt="Encendedor" width="100%">
+                <h3>Encendedor (chispeador) manual para soldadura de gas</h3>
+                <p>TRUPER<br>$42.00</p>
+                <button>Ver opciones</button>
+            </div>
+            <div class="product">
+                <img src="cautines.png" alt="Cautines" width="100%">
+                <h3>Cautines tipo lápiz, Pretul</h3>
+                <p>3 opciones disponibles<br>Desde: $59.00</p>
+                <button>Ver opciones</button>
+            </div>
+        </div>
+        <div class="pagination">
+            <span>1</span> <span>2</span> <span>3</span> <span>4</span> <span>5</span>
+        </div>
+    </div>
+</body>
+</html>
